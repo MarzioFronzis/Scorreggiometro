@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T19:51:05.470Z",
+  "today": {
+    "co2_g": 26,
+    "scorregge": 2600
+  },
+  "cumulative": {
+    "co2_g": 26,
+    "scorregge": 2600,
+    "delfini": 2.097799511002445e-13
+  },
+  "history": [
+    {
+      "date": "2026-12-18",
+      "co2_g": 26,
+      "scorregge": 2600
+    }
+  ],
+  "estimate": true
+}
