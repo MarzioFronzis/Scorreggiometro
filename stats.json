@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T20:59:55.013Z",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T14:00:34Z",
   "today": {
-    "co2_g": 30,
-    "scorregge": 3000
+    "co2_g": 0,
+    "scorregge": 0
   },
   "cumulative": {
     "co2_g": 30,
@@ -16,6 +16,11 @@
       "date": "2026-12-18",
       "co2_g": 30,
       "scorregge": 3000
+    },
+    {
+      "date": "2026-12-20",
+      "co2_g": 0,
+      "scorregge": 0
     }
   ],
   "estimate": true
