@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T02:01:22Z",
+  "updated_at": "2026-12-27T09:05:16Z",
   "today": {
-    "co2_g": 3,
-    "scorregge": 300
+    "co2_g": 6,
+    "scorregge": 600
   },
   "cumulative": {
-    "co2_g": 197,
-    "scorregge": 19700,
-    "delfini": 1.5894865525672374e-12
+    "co2_g": 200,
+    "scorregge": 20000,
+    "delfini": 1.6136919315403423e-12
   },
   "history": [
     {
@@ -49,8 +49,8 @@
     },
     {
       "date": "2026-12-27",
-      "co2_g": 3,
-      "scorregge": 300
+      "co2_g": 6,
+      "scorregge": 600
     }
   ],
   "estimate": true
